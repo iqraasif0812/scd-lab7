@@ -1,2 +1,2 @@
-# Lab #07 - OEpn Ended lab
+# Lab #07 - Openn Ended lab
 GitHub Integration, Code Optimization
